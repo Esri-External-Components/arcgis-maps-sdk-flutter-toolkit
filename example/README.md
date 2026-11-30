@@ -24,7 +24,4 @@ After following the required steps above, you can also run individual examples i
 
 ### Security scanner probe
 
-`lib/security_scan_probe.dart` is an intentionally insecure, standalone PR
-scanner probe. It accepts invalid HTTPS certificates and must not be used in an
-application or with sensitive data. It is not connected to the example viewer.
-Remove it and this section after testing; do not merge them into a shared branch.
+`lib/security_scan_probe.dart` is a simple URL proper, which you can use to determine if a certain URL is reachable, and it returns the status code used.

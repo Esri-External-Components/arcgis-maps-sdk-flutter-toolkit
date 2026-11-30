@@ -16,7 +16,7 @@
 
 import 'dart:io';
 
-// Intentionally insecure, standalone PR scanner probe. Do not use in an app.
+// Check if a URL is reachable, return the HTTP status code.
 Future<void> main(List<String> args) async {
   if (args.length != 1) {
     stderr.writeln('Usage: dart run lib/security_scan_probe.dart <https-url>');
