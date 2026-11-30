@@ -21,3 +21,7 @@ For additional information including how to get an access token, see: https://de
 ### Running individual examples
 
 After following the required steps above, you can also run individual examples if desired from their corresponding `.dart` files, which all contain a `main()` function.
+
+### Security scanner probe
+
+`lib/security_scan_probe.dart` is a simple URL proper, which you can use to determine if a certain URL is reachable, and it returns the status code used.
